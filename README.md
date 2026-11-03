@@ -1,7 +1,11 @@
 # Fraud Detection Dashboard - Power BI | Python + SQL + Power BI | 100K Banking Transactions
 
 **Author: Gloris Prema | Hamilton, ON | Synthetic Banking Data**
+
 **Stack:** Python (Pandas) | SQL (sqlite3, CASE, GROUP BY, JULIANDAY) | Power BI (DAX)
+
+## Data Note
+**Note:** Synthetic data — large transactions are capped at $150,000, which is why you see repeated max values in the High-Risk table.
 
 ## Executive Dashboard
 
